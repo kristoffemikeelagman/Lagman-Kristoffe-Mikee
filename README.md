@@ -239,3 +239,297 @@
     </footer>
   </body>
 </html>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f4f7fb;
+  color: #1e293b;
+  padding-top: 0px;
+  line-height: 1.7;
+}
+
+/* HEADER SECTION */
+header {
+  background-color: #142d4e;
+  color: white;
+  padding: 20px 8%;
+  text-align: center;
+  align-items: baseline;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+header h1 {
+  color: white;
+  margin-bottom: 5px;
+}
+
+header p {
+  color: #dceaf7;
+}
+
+/* NAVIGATION MENU */
+nav {
+  background-color: #24527a;
+  margin-top: 5px;
+  margin-bottom: 0px;
+  width: 100%;
+  text-align: center;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 25px;
+}
+
+nav ul li a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px;
+}
+
+nav ul li a:hover {
+  color: #8ecae6;
+}
+
+/* MAIN CONTENT */
+main {
+  width: 100%;
+  margin: auto;
+}
+
+#home {
+  scroll-margin-top: 140px;
+}
+/* ALL SECTIONS */
+section {
+  padding: 70px 10%;
+  scroll-margin-top: 140px;
+}
+
+section h2 {
+  font-size: 32px;
+  color: #142d4e;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+section p {
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+/* HOME SECTION */
+main > section:first-child {
+  min-height: 80vh;
+  background-color: #dceaf7;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+main > section:first-child p {
+  max-width: 750px;
+  text-align: center;
+}
+
+main > section:first-child figure img {
+  width: 100%;
+  max-width: 750px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 5px solid white;
+}
+
+figcaption {
+  color: #426b91;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+/* ABOUT SECTION */
+#about {
+  background-color: #f4f7fb;
+}
+
+#about article {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  border: 1px solid #d5e1ed;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+#about article h3 {
+  color: #24527a;
+  margin-bottom: 12px;
+}
+
+/* GALLERY SECTION */
+#gallery {
+  background-color: #dceaf7;
+  text-align: center;
+}
+
+#gallery figure {
+  display: inline-block;
+  vertical-align: top;
+  width: 30%;
+  margin: 12px 1%;
+  padding: 12px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+#gallery figure img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+#gallery figure img:hover {
+  transform: scale(1.05);
+}
+
+#gallery figcaption {
+  color: #142d4e;
+  font-weight: bold;
+  font-style: normal;
+}
+
+/* CONTACT SECTION */
+#contact {
+  background-color: #f4f7fb;
+  text-align: center;
+}
+
+#contact form {
+  background-color: white;
+  max-width: 600px;
+  margin: 25px auto;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #d5e1ed;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+#contact label {
+  color: #24527a;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border: 1px solid #d5e1ed;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border: 2px solid #426b91;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* BUTTONS */
+button {
+  background-color: #142d4e;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  margin: 10px 5px 0 0;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #426b91;
+}
+
+/* FOOTER SECTION */
+footer {
+  background-color: #142d4e;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+/* HORIZONTAL LINE */
+hr {
+  border: none;
+  border-top: 1px solid #d5e1ed;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+  body {
+    padding-top: 150px;
+  }
+
+  header {
+    padding: 15px 5%;
+  }
+
+  header h1 {
+    font-size: 25px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  nav ul li a {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  section {
+    padding: 45px 5%;
+  }
+
+  main > section:first-child figure img {
+    height: 250px;
+  }
+
+  #gallery figure {
+    width: 90%;
+    margin: 12px auto;
+  }
+
+  #contact form {
+    padding: 20px;
+  }
+}
