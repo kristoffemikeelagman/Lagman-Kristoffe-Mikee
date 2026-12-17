@@ -1,205 +1,241 @@
-# Lagman-Kristoffe-Mikee
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Personal Gallery</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Discover Amsterdam</title>
+    <link rel="stylesheet" href="prelimlab3style.css" />
   </head>
-  <nav class="navbar">
-    <ul class="nav-links">
-      <li><a href="signup.html" class="signupbox">Sign Up</a></li>
-      <li><a href="login.html" class="loginbox">Log In</a></li>
-    </ul>
-  </nav> 
-  <body> 
-   
-        
-      </ul>
-      <div class="container">
-        <h1>
-            Welcome to my Personal Gallery
-        </h1>
-      </div>
+  <body>
+    <!-- HEADER SECTION -->
+    <header>
+      <h1>Discover Amsterdam</h1>
+      <p>Explore the Beauty, Culture, and History of the Netherlands</p>
 
-      <div class="main">
-        <h1>Log in</h1>
-        <p>Please fill in this form to log in.</p>
-        <hr />
+      <!-- NAVIGATION MENU -->
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
 
-        <label for="email"><b>Email</b></label>
-        <input type="text" placeholder="Enter Email" name="email" required />
+    <main>
+      <!-- HOME SECTION -->
 
-        <label for="psw"><b>Password</b></label>
-        <input
-          type="password"
-          placeholder="Enter Password"
-          name="psw"
-          required
-        />
-
-       
-        <label>
-          <input
-            type="checkbox"
-            checked="checked"
-            name="remember"
-            style="margin-bottom: 15px"
-          />
-          Remember me
-        </label>
-
-        <button type="button" class="signup-btn">Sign Up</button>
+      <section id="#home">
+        <h2>Welcome to Amsterdam!</h2>
 
         <p>
-          By loging in, you agree to our
-          <a href="#" style="color: dodgerblue">Terms & Privacy</a>.
+          Welcome to Amsterdam, one of the most beautiful and charming cities in
+          Europe. Discover its famous canals, historic buildings, colorful
+          streets, and unique culture. Whether you love history, art,
+          architecture, or traveling, Amsterdam has something special to offer.
         </p>
-   
-        <div class="clearfix">
-          <button type="submit" class="signup-btn">Log In</button>
-        </div>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?w=900"
+            alt="Beautiful view of Amsterdam canals and buildings"
+            width="600"
+            height="350"
+          />
+          <figcaption>
+            A beautiful view of Amsterdam's famous canals.
+          </figcaption>
+        </figure>
+
         <p>
-            Don't have an account yet?
+          Start your journey and discover what makes Amsterdam a wonderful
+          destination!
+        </p>
+      </section>
+
+      <hr />
+
+      <!-- ABOUT SECTION -->
+      <section id="about">
+        <h2>About Amsterdam</h2>
+
+        <article>
+          <h3>Location</h3>
+
+          <p>
+            Amsterdam is the capital city of the Netherlands, located in the
+            western part of the country. It is famous for its beautiful canals,
+            bridges, bicycles, and historic architecture. The city is also an
+            important center for tourism, business, education, and culture.
           </p>
-    </div>
-      </div>
-    </form>
+        </article>
+
+        <article>
+          <h3>History</h3>
+
+          <p>
+            Amsterdam began as a small fishing village during the 12th century.
+            It developed into an important trading center during the Dutch
+            Golden Age in the 17th century. Its canals, merchant houses, and
+            historic buildings reflect its rich history. Today, Amsterdam is
+            recognized as one of Europe's most visited cities.
+          </p>
+        </article>
+
+        <article>
+          <h3>Why I Like Amsterdam</h3>
+
+          <p>
+            Amsterdam is one of my dream destinations because of its peaceful
+            atmosphere, beautiful scenery, and fascinating architecture. I
+            especially admire the houses beside the canals and the many bicycles
+            throughout the city.
+          </p>
+
+          <p>
+            I also appreciate its museums, art, and cultural diversity. I would
+            love to walk along its streets, explore its historical places, and
+            experience the unique lifestyle of its people someday.
+          </p>
+        </article>
+      </section>
+
+      <hr />
+
+      <!-- GALLERY SECTION -->
+      <section id="gallery">
+        <h2>Amsterdam Photo Gallery</h2>
+
+        <p>
+          Take a look at some beautiful sights and famous attractions in
+          Amsterdam.
+        </p>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?w=500"
+            alt="Amsterdam canal houses"
+            width="300"
+            height="200"
+          />
+          <figcaption>1. Brouwersgracht</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="c:\Users\Trina\Downloads\download (1).jfif"
+            alt="Amsterdam canal view"
+            width="300"
+            height="200"
+          />
+          <figcaption>2. Beautiful Amsterdam Canals</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?w=500"
+            alt="Amsterdam city architecture"
+            width="300"
+            height="200"
+          />
+          <figcaption>3. Historic City Architecture</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?w=500"
+            alt="European city street"
+            width="300"
+            height="200"
+          />
+          <figcaption>4. Charming European Streets</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=500"
+            alt="Bicycle in a European city"
+            width="300"
+            height="200"
+          />
+          <figcaption>5. Bicycle Culture</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+            alt="Beautiful European landscape"
+            width="300"
+            height="200"
+          />
+          <figcaption>6. Beautiful European Scenery</figcaption>
+        </figure>
+      </section>
+
+      <hr />
+
+      <!-- CONTACT SECTION -->
+      <section id="contact">
+        <h2>Contact Us</h2>
+
+        <p>
+          Do you have questions or want to learn more about Amsterdam? Send us a
+          message!
+        </p>
+
+        <form action="#" method="post">
+          <p>
+            <label for="name">Full Name:</label><br />
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="email">Email Address:</label><br />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="message">Your Message:</label><br />
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              cols="40"
+              placeholder="Write your message here..."
+              required
+            ></textarea>
+          </p>
+
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+        </form>
+      </section>
+    </main>
+
+    <hr />
+
+    <!-- FOOTER SECTION -->
+    <footer>
+      <p><strong>Student Name:</strong> Kristoffe Mikee Y. Lagman</p>
+
+      <p>
+        <strong>Program & Year and Section:</strong> BS Computer Science - 1CS-C
+      </p>
+
+      <p>&copy; 2026 Discover Amsterdam. All Rights Reserved.</p>
+    </footer>
   </body>
 </html>
-* {
-  margin: 0%;
-  padding: 0%;
-  box-sizing: border-box;
-}
-
-.navbar {
-  background: #2c3e50;
-  padding: 15px 0;
-  box-shadow: 0 2px 8px #00000033;
-}
-
-.nav-links {
-  display: flex;
-  justify-content: center;
-  list-style: none;
-  gap: 30px;
-}
-
-.nav-links a {
-  color: white;
-  text-decoration: none;
-  padding: 10px 20px;
-  border-radius: 30px;
-  transition: 0.3s;
-}
-
-.nav-links a:hover {
-  background: #3498db;
-}
-
-.nav-links a.active {
-  background: #3498db;
-  font-weight: bold;
-}
-
-ul li a {
-  text-decoration: none;
-  color: #fff;
-  text-align: center;
-}
-
-.container {
-  width: 80%;
-  max-width: 900px;
-  margin: 100px auto;
-  background: white;
-  padding: 40px;
-  border-radius: 12px;
-  box-shadow: 0 5px 15px #0000001a;
-  text-align: center;
-}
-
-.main {
-  text-align: center;
-  color: #000000;
-  font-family: Arial;
-}
-
-input[type="text"],
-input[type="password"] {
-  width: 30%;
-  padding: 15px;
-  margin: 5px 0 22px 0;
-  display: block;
-  border: none;
-  background: #91d3ff;
-  border-radius: 15px;
-  text-align: center;
-}
-
-input[type="text"]:focus,
-input[type="password"]:focus {
-  background-color: #b1dcf8;
-  outline: none;
-  text-align: center;
-}
-
-
-hr {
-  border: 1px solid #f1f1f1;
-  margin-bottom: 25px;
-}
-
-/* Set a style for all buttons */
-button {
-  background-color: #1078ff;
-  color: white;
-  padding: 14px 20px;
-  margin: 8px 0;
-  border: none;
-  cursor: pointer;
-  opacity: 0.9;
-}
-
-button:hover {
-  opacity: 1;
-}
-
-/* Extra styles for the cancel button */
-.cancelbtn {
-  padding: 14px 20px;
-  background-color: #f44336;
-}
-
-/* Float cancel and signup buttons and add an equal width */
-.cancelbtn,
-.signupbtn {
-  float: left;
-  width: 50%;
-}
-
-/* Add padding to container elements */
-.container {
-  padding: 16px;
-}
-
-.clearfix {
-  display: flex;
-  justify-content: center;
-  list-style: none;
-  gap: 30px;
-}
-
-.clearfix a {
-  color: white;
-  text-decoration: none;
-  padding: 10px 20px;
-  border-radius: 30px;
-  transition: 0.3s;
-}
-
-.clearfix a:hover {
-  background: #3498db;
-}
